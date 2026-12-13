@@ -1,43 +1,8 @@
 {
  "user": "Andrei9383",
- "fetched": "2026-12-12T19:54:01+00:00",
- "total": 959,
+ "fetched": "2026-12-13T19:18:09+00:00",
+ "total": 960,
  "days": [
-  {
-   "date": "2025-12-07",
-   "count": 2,
-   "weekday": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 1,
-   "weekday": 1
-  },
-  {
-   "date": "2025-12-09",
-   "count": 1,
-   "weekday": 2
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0,
-   "weekday": 3
-  },
-  {
-   "date": "2025-12-11",
-   "count": 0,
-   "weekday": 4
-  },
-  {
-   "date": "2025-12-12",
-   "count": 0,
-   "weekday": 5
-  },
-  {
-   "date": "2025-12-13",
-   "count": 0,
-   "weekday": 6
-  },
   {
    "date": "2025-12-14",
    "count": 0,
@@ -1857,6 +1822,11 @@
    "date": "2026-12-12",
    "count": 11,
    "weekday": 6
+  },
+  {
+   "date": "2026-12-13",
+   "count": 1,
+   "weekday": 0
   }
  ],
  "repos": {
